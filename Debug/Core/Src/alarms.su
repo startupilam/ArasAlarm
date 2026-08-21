@@ -1,0 +1,8 @@
+../Core/Src/alarms.c:7:6:TPA3118_On	8	static
+../Core/Src/alarms.c:12:6:TPA3118_Off	8	static
+../Core/Src/alarms.c:17:6:SPK_On	8	static
+../Core/Src/alarms.c:22:6:SPK_Off	8	static
+../Core/Src/alarms.c:27:6:Alarm_On	8	static
+../Core/Src/alarms.c:33:6:Alarm_Off	8	static
+../Core/Src/alarms.c:41:6:Alarm_Beep1	8	static
+../Core/Src/alarms.c:50:6:Alarm_Beep2	8	static

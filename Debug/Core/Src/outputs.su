@@ -1,0 +1,17 @@
+../Core/Src/outputs.c:7:6:LED1_on	8	static
+../Core/Src/outputs.c:13:6:LED2_on	8	static
+../Core/Src/outputs.c:19:6:LED3_on	8	static
+../Core/Src/outputs.c:26:6:LOGO_on	8	static
+../Core/Src/outputs.c:33:6:BUZZER_on	8	static
+../Core/Src/outputs.c:41:6:LED1_off	8	static
+../Core/Src/outputs.c:47:6:LED2_off	8	static
+../Core/Src/outputs.c:53:6:LED3_off	8	static
+../Core/Src/outputs.c:60:6:LOGO_off	8	static
+../Core/Src/outputs.c:67:6:BUZZER_off	8	static
+../Core/Src/outputs.c:77:6:LED1_blink	8	static
+../Core/Src/outputs.c:83:6:LED2_blink	8	static
+../Core/Src/outputs.c:89:6:LED3_blink	8	static
+../Core/Src/outputs.c:96:6:LOGO_blink	8	static
+../Core/Src/outputs.c:103:6:BUZZER_blink1	8	static
+../Core/Src/outputs.c:111:6:Notify_SMS	8	static
+../Core/Src/outputs.c:126:6:BUZZER_blink3	8	static

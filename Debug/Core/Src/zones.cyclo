@@ -1,0 +1,3 @@
+../Core/Src/zones.c:14:6:Zones_Init	2
+../Core/Src/zones.c:21:6:Zones_Read	3
+../Core/Src/zones.c:33:9:Zone_GetState	2

@@ -1,0 +1,5 @@
+../Core/Src/battery.c:8:6:Battery_Init	1
+../Core/Src/battery.c:14:10:Battery_ReadADC	6
+../Core/Src/battery.c:40:10:Battery_GetVoltage_mV	1
+../Core/Src/battery.c:49:9:Battery_GetPercent	5
+../Core/Src/battery.c:59:9:Battery_ReadPercent	1

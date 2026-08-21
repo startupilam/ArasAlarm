@@ -1,0 +1,14 @@
+../Core/Src/stm32f1xx_it.c:81:6:HAL_UART_RxCpltCallback	3
+../Core/Src/stm32f1xx_it.c:94:6:HAL_TIM_PeriodElapsedCallback	4
+../Core/Src/stm32f1xx_it.c:151:6:NMI_Handler	1
+../Core/Src/stm32f1xx_it.c:167:6:HardFault_Handler	3
+../Core/Src/stm32f1xx_it.c:188:6:MemManage_Handler	1
+../Core/Src/stm32f1xx_it.c:203:6:BusFault_Handler	1
+../Core/Src/stm32f1xx_it.c:218:6:UsageFault_Handler	1
+../Core/Src/stm32f1xx_it.c:233:6:DebugMon_Handler	1
+../Core/Src/stm32f1xx_it.c:246:6:SysTick_Handler	2
+../Core/Src/stm32f1xx_it.c:275:6:DMA1_Channel1_IRQHandler	1
+../Core/Src/stm32f1xx_it.c:289:6:DMA1_Channel6_IRQHandler	1
+../Core/Src/stm32f1xx_it.c:303:6:ADC1_2_IRQHandler	1
+../Core/Src/stm32f1xx_it.c:318:6:TIM2_IRQHandler	1
+../Core/Src/stm32f1xx_it.c:332:6:USART2_IRQHandler	1

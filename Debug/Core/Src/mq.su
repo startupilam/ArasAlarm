@@ -1,0 +1,2 @@
+../Core/Src/mq.c:6:10:MQ2_Read	16	static
+../Core/Src/mq.c:20:9:MQ2_IsGasDetected	8	static

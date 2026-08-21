@@ -1,0 +1,5 @@
+../Core/Src/ws2812.c:14:13:WS2812_Encode	40	static
+../Core/Src/ws2812.c:41:6:WS2812_SetLED	16	static
+../Core/Src/ws2812.c:50:6:WS2812_Init	16	static
+../Core/Src/ws2812.c:59:6:WS2812_Send	16	static
+../Core/Src/ws2812.c:95:6:WS2812_off	16	static

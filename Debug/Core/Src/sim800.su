@@ -1,0 +1,13 @@
+../Core/Src/sim800.c:13:6:SIM800_PowerKey	8	static
+../Core/Src/sim800.c:22:6:SIM800_StartRX	8	static
+../Core/Src/sim800.c:32:9:SIM800_WaitFor	24	static
+../Core/Src/sim800.c:45:9:SIM800_SendCmd	24	static
+../Core/Src/sim800.c:54:9:SIM800_Init	16	static
+../Core/Src/sim800.c:113:9:SIM800_CheckSIM	16	static
+../Core/Src/sim800.c:130:9:SIM800_WaitForNetwork	24	static
+../Core/Src/sim800.c:151:9:SIM800_GetRSSI	16	static
+../Core/Src/sim800.c:167:9:SIM800_SendSMS_Text	96	static
+../Core/Src/sim800.c:197:9:SIM800_ParseCMT	32	static
+../Core/Src/sim800.c:230:17:Build_UCS2_PDU	56	static
+../Core/Src/sim800.c:293:9:SIM800_SendSMS_Persian	64	static
+../Core/Src/sim800.c:339:6:SIM800_Call	56	static

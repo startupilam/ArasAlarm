@@ -1,0 +1,8 @@
+../Core/Src/smslist.c:15:9:SMS_SetLang	16	static
+../Core/Src/smslist.c:16:9:SMS_GetLang	4	static
+../Core/Src/smslist.c:48:13:Build_ZoneMsg_FA	32	static
+../Core/Src/smslist.c:78:13:Build_ZoneMsg_EN	32	static
+../Core/Src/smslist.c:108:13:Build_WirelessMsg_FA	32	static
+../Core/Src/smslist.c:138:13:Build_WirelessMsg_EN	32	static
+../Core/Src/smslist.c:167:9:SMS_SendAll	32	static
+../Core/Src/smslist.c:222:6:SMS_CallAll	24	static
